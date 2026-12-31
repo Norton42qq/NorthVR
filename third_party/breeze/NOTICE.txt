@@ -1,0 +1,7 @@
+Breeze icons by the KDE Breeze contributors
+https://invent.kde.org/frameworks/breeze-icons
+Unmodified SVG sources from Arch Linux breeze-icons 6.33.0-1,
+actions/16 and places/16 (user-trash). Symlinks resolved during copying.
+The package lists LGPL-3.0-or-later and LGPL-2.1-only. License texts are
+included here. NorthVR renders the icons in the current palette.
+To replace an icon, edit the corresponding SVG in icons/ and rebuild NorthVR.

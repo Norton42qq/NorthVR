@@ -2,33 +2,40 @@
 
 **English** · [Русский](README.ru.md)
 
-**NorthVR** is a Minecraft Java Edition launcher for Linux with [Vivecraft](https://www.vivecraft.org/) support. Choose a version to play on your monitor or in a VR headset. NorthVR downloads the game and installs the mods included in your selection. The launcher interface is in Russian.
-
-> **Project status.** NorthVR is in development. You can browse and install game versions, but launching the game through NorthVR is currently unavailable.
+**NorthVR** is a Minecraft Java Edition launcher for Linux with [Vivecraft](https://www.vivecraft.org/) support. Create separate instances for playing on a monitor or in VR. NorthVR automatically installs everything you need to play.
 
 ## How to play in VR
 
 1. Make sure your headset and controllers are connected and working.
-2. Sign in with the Microsoft account that owns Minecraft Java Edition.
-3. Choose a version with **Vivecraft** in its name.
-4. Click **Играть** (Play).
+2. Open **Accounts** and sign in with the Microsoft account that owns Minecraft Java Edition.
+3. Click **Create instance**, choose a Minecraft version and check **Vivecraft**.
+4. Give your instance a name and adjust the memory limit if you like. Click **Create**.
+5. Select the instance and click **Install and play**. Next time, just click **Play**.
+
+NorthVR checks for your headset before launching the game. If it can't find the headset, check the connection and try again from the same window.
+
+If you use **Monado**, close SteamVR and enable **Monado (OpenXR)** in the launcher settings.
 
 ## Which setup should I choose?
 
-For your first game in VR, try **Vivecraft + Fabric**. If you have a particular mod in mind, check which Minecraft version it supports and whether it requires Forge.
+For your first game in VR, try **Vivecraft + Forge + OptiFine**. If you have a particular mod in mind, check which Minecraft version and mod loader it supports.
 
-| If you want to… | Choose |
+| If you want to… | What to select |
 | --- | --- |
-| Play on a monitor without mods | Обычная (Vanilla) |
-| Try Minecraft in VR | Vivecraft + Fabric |
-| Add Forge mods | Vivecraft + Forge |
-| Use OptiFine with Forge | Vivecraft + Forge + OptiFine |
-| Revisit an older Minecraft version in VR | A Vivecraft setup marked «архив» (Legacy) |
+| Play on a monitor without mods | Select **No loader** and leave Vivecraft unchecked |
+| Play on a monitor with mods | Select Fabric or Forge and leave Vivecraft unchecked |
+| Try Minecraft in VR | Select Forge and check Vivecraft |
+| Play in VR with Fabric mods | Select Fabric and check Vivecraft |
+| Use OptiFine in VR | Select Forge, check Vivecraft and choose **Vivecraft + OptiFine** |
 
-Search for a version number like `1.20.1` to see the available setups for that release. You can also search by mod name, such as `OptiFine`.
+Search for a version number like `1.21.1`. Available loaders and Vivecraft options depend on the Minecraft version. NorthVR also offers archived Vivecraft builds for older versions.
 
-**Each setup has its own worlds and settings.** If a world seems to be missing after you switch setups, go back to the one you used to create it.
+## What can I change after creating an instance?
+
+- Open **Version and loader** to switch Minecraft versions or mod loaders. Back up any worlds you want to keep before changing versions.
+- Choose a Java version and set a memory limit for each instance.
+- Switch between Microsoft accounts under **Accounts**. Open **Skins** to change your skin and preview it on a 3D model.
 
 ---
 
-NorthVR is an unofficial project. It is not affiliated with Mojang Studios, Microsoft, or the Vivecraft team.
+NorthVR is an unofficial project. It is not affiliated with Mojang Studios, Microsoft, or the Vivecraft team. NorthVR is released under the [MIT License](LICENSE).

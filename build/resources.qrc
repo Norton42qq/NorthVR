@@ -1,0 +1,26 @@
+<RCC><qresource prefix="/">
+<file alias="legacy.json">../legacy.json</file>
+<file alias="northvr.svg">../northvr.svg</file>
+<file alias="dymka.png">../dymka.png</file>
+<file alias="i18n/northvr_en.qm">northvr_en.qm</file>
+</qresource><qresource prefix="/breeze">
+<file alias="icons/archive-insert.svg">../third_party/breeze/icons/archive-insert.svg</file>
+<file alias="icons/configure.svg">../third_party/breeze/icons/configure.svg</file>
+<file alias="icons/dialog-cancel.svg">../third_party/breeze/icons/dialog-cancel.svg</file>
+<file alias="icons/document-edit.svg">../third_party/breeze/icons/document-edit.svg</file>
+<file alias="icons/document-open-folder.svg">../third_party/breeze/icons/document-open-folder.svg</file>
+<file alias="icons/edit-copy.svg">../third_party/breeze/icons/edit-copy.svg</file>
+<file alias="icons/edit-find.svg">../third_party/breeze/icons/edit-find.svg</file>
+<file alias="icons/list-add.svg">../third_party/breeze/icons/list-add.svg</file>
+<file alias="icons/media-playback-start.svg">../third_party/breeze/icons/media-playback-start.svg</file>
+<file alias="icons/system-users.svg">../third_party/breeze/icons/system-users.svg</file>
+<file alias="icons/user-trash.svg">../third_party/breeze/icons/user-trash.svg</file>
+<file alias="icons/view-grid.svg">../third_party/breeze/icons/view-grid.svg</file>
+<file alias="icons/view-list-text.svg">../third_party/breeze/icons/view-list-text.svg</file>
+<file alias="icons/view-preview.svg">../third_party/breeze/icons/view-preview.svg</file>
+<file alias="icons/view-refresh.svg">../third_party/breeze/icons/view-refresh.svg</file>
+<file alias="GPL-3.0-or-later.txt">../third_party/breeze/GPL-3.0-or-later.txt</file>
+<file alias="LGPL-2.1-only.txt">../third_party/breeze/LGPL-2.1-only.txt</file>
+<file alias="LGPL-3.0-or-later.txt">../third_party/breeze/LGPL-3.0-or-later.txt</file>
+<file alias="NOTICE.txt">../third_party/breeze/NOTICE.txt</file>
+</qresource></RCC>
